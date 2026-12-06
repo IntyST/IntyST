@@ -135,8 +135,6 @@ My academic training provided a foundation in programming, databases, web develo
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [IntyST/curso_fundamentos_javascript](https://github.com/IntyST/curso_fundamentos_javascript)<br>
 2. ⬆️ Pushed undefined commit(s) to [IntyST/curso_fundamentos_javascript](https://github.com/IntyST/curso_fundamentos_javascript)<br>
-3. ⭐ Starred [platzi/react-js](https://github.com/platzi/react-js)<br>
-4. ⬆️ Pushed undefined commit(s) to [IntyST/mi_cuarto_repo](https://github.com/IntyST/mi_cuarto_repo)<br>
 <!--RECENT_ACTIVITY:end-->
 ---
 
