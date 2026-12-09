@@ -133,7 +133,6 @@ My academic training provided a foundation in programming, databases, web develo
 
 ### :zap: My recent activity
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [IntyST/curso_fundamentos_javascript](https://github.com/IntyST/curso_fundamentos_javascript)<br>
 <!--RECENT_ACTIVITY:end-->
 ---
 
